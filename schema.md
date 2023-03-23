@@ -41,7 +41,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
-| `owner_id` | integer | not null, indexed, foreign key |
+| `owner_id` | bigint | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
