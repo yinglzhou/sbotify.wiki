@@ -1,21 +1,8 @@
-`{
-entities: {
 
+``` javascript
+{
+entities: {
+}
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-}`
+```
