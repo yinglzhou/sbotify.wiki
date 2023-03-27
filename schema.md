@@ -3,13 +3,14 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
+| `name` | string | not null, indexed |
 | `email` | string | not null, unique, indexed |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, unique, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `has_many` playlists
-- indexed at `email` and `session_token`
+- indexed at `email`, `session_token`, and `name`
 
 
 ### `artists`
