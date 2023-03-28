@@ -10,12 +10,8 @@
 - `/library/playlists`
   - `PlaylistIndex`
       - `PlaylistIndexItem`
-- `/playlists/new`
-  - `PlaylistForm`
 - `/playlists/:playlistId`
   - `PlaylistShow`
-- `/playlists/edit`
-  - `PlaylistForm`
 - `/search`
   - `SearchBarForm`
 
