@@ -7,6 +7,7 @@
   - `SessionForm`  
 - `/users/:userId`
   - `ProfileComponent`
+- `/library/playlists`
   - `PlaylistIndex`
       - `PlaylistIndexItem`
 - `/playlists/new`
