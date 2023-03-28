@@ -1,6 +1,6 @@
 # Frontend Routes
 - `/`
-  - `Splash`  
+  - `Splash/Homepage`  
 - `/login`
   - `SessionForm`  
 - `/signup`
@@ -15,6 +15,9 @@
   - `PlaylistShow`
 - `/playlists/edit`
   - `PlaylistForm`
+- `/search`
+  - `SearchBarForm`
+
 
 
 
