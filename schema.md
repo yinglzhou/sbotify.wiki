@@ -40,14 +40,13 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
-| `title` | string | not null, indexed |
 | `album_id` | bigint | not null, indexed, foreign key |
 | `title` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `belongs_to` album
-- indexed at `album_id` and `title`
+- indexed at `album_id`
 
  
 ### `playlists`
