@@ -36,8 +36,8 @@ sbotify is a Spotify clone that allows users to browse through music albums and 
   
   
   
-## Bonus
-#### Following/Unfollowing
+### Bonus
+### Following/Unfollowing
 - Logged in user will be able to follow/unfollow another existing user
 - They will also be able to follow/unfollow playlists
 - Playlists that a user follows will show up on their profile
