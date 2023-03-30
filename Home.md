@@ -1,6 +1,7 @@
 Welcome to the sbotify wiki!
 
 # sbotify
+[sbotify live]()
 - [Features](https://github.com/yinglzhou/sbotify/wiki/mvp-list)
 - [Schema](https://github.com/yinglzhou/sbotify/wiki/schema)
 - [Sample State](https://github.com/yinglzhou/sbotify/wiki/sample-state)
