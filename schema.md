@@ -66,10 +66,11 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `playlist_id` | bigint | not null, indexed, foreign key |
+| `song_id` | bigint | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `belongs_to` playlist
-- indexed at `playlist_id`
+- indexed at `playlist_id` and `song_id`
 
 
