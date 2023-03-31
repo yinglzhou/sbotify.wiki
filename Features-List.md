@@ -1,4 +1,4 @@
-# MVP List
+# Features List
 sbotify is a Spotify clone that allows users to browse through music albums and play songs of their choice. When logged in, users will be able to create playlists under their profiles.  
 ### 1. Hosting
 - Hosting will be done through Render
