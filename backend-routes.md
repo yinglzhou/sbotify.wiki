@@ -30,7 +30,3 @@
 ### `albums`
 - `GET /api/album` - returns relevant albums (filtered by `data`/`params`)
 - `GET /api/album/:id` - returns an album
-
-### `follows`
-- `POST /api/follows` - follows a user
-- `DELETE /api/follows` - unfollows a user
