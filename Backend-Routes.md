@@ -13,7 +13,7 @@
 - `DELETE /api/session` - log out
 
 ### `playlists`
-- `GET /api/playlists` - returns relevant playlists (filtered by `data`/`params`)
+- `GET /api/playlists` - returns relevant playlists (filtered by `data`/`params`) (search)
 - `GET /api/playlists/:id` - returns a playlist
 - `POST /api/playlists/:id` - create a playlist
 - `PATCH /api/playlists/:id` - update a playlist
@@ -24,9 +24,13 @@
 - `DELETE /api/playlists_tracks` - delete track from playlist
 
 ### `artists`
-- `GET /api/artists` - returns relevant artists (filtered by `data`/`params`)
+- `GET /api/artists` - returns relevant artists (filtered by `data`/`params`) (search)
 - `GET /api/artists/:id` - returns an artist
 
 ### `albums`
-- `GET /api/album` - returns relevant albums (filtered by `data`/`params`)
+- `GET /api/album` - returns relevant albums (filtered by `data`/`params`) (search)
 - `GET /api/album/:id` - returns an album
+
+### `song`
+- `GET /api/song` - returns relevant song (filtered by `data`/`params`) (search)
+- `GET /api/song/:id` - returns a song 
