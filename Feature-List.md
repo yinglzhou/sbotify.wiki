@@ -10,7 +10,7 @@ sbotify is a Spotify clone that allows users to browse through music albums and 
 - If a user is not logged in, they will not be able to create playlists
 
 ### 3. Albums and Songs (2 days)
-- Albums will be displayed on the homepage
+- When a User is logged out, albums will be displayed on the homepage
 - Users will be able to view albums and click on them to view the songs they contain
 
 ### 4. Play Bar (2 days)
@@ -21,12 +21,13 @@ sbotify is a Spotify clone that allows users to browse through music albums and 
 - Any user will be able to use this feature (logged in/logged out)
 
 ### 5. Playlists (2 days)
+- When a user is logged in, their playlists will be displayed on the homepage
 - Logged in users will be able to create playlists
 - They will be able to update it by adding new tracks or removing previous ones
 - Users will only be able to delete their own playlists
 
 ### 6. Search Bar (2 days)
-- Users will be able to type into a search field to look for songs, albums, or playlists
+- Users will be able to type into a search field to look for songs, albums, playlists, or other users
 
 ### 7. Production Readme  
   
