@@ -9,8 +9,10 @@
 | `session_token` | string | not null, unique, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+- indexed on `name`
+- indexed on `email` and `session_token`, `unique: true`
 - `has_many` playlists
-- indexed at `email`, `session_token`, and `name`
 
 
 ### `artists`
@@ -20,8 +22,10 @@
 | `name` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+
+- indexed on `name`
 - `has_many` albums
-- indexed at `name`
 
 ### `albums`
 | Column Name | Data Type | Details |
@@ -32,9 +36,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `artist_id` references `artists`
 - `has_many` songs
 - `belongs_to` artist
-- indexed at `artist_id` and `name`
+- indexed on `artist_id` and `name`
 
 ### `songs`
 | Column Name | Data Type | Details |
@@ -45,8 +50,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `album_id` references `albums`
 - `belongs_to` album
-- indexed at `album_id`
+- indexed on `album_id`
 
  
 ### `playlists`
@@ -58,8 +64,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `owner_id` references `users`
 - `belongs_to` user
-- indexed at `owner_id` and `name`
+- indexed on `owner_id` and `name`
 
 ### `playlist_tracks`
 | Column Name | Data Type | Details |
@@ -70,7 +77,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+- `song_id` references `songs`
+- `playlist_id` references `playlists`
+- indexed on `playlist_id` and `song_id`
 - `belongs_to` playlist
-- indexed at `playlist_id` and `song_id`
 
 
