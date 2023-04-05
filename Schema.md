@@ -46,11 +46,13 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `album_id` | bigint | not null, indexed, foreign key |
+| `artist_id` | bigint | not null, indexed, foreign key |
 | `title` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 - `album_id` references `albums`
+- `artist_id` references `artists`
 - `belongs_to` album
 - indexed on `album_id`
 
