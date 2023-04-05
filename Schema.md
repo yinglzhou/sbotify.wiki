@@ -46,9 +46,9 @@
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
 | `duration` | string | not null |
+| `title` | string | not null |
 | `album_id` | bigint | not null, indexed, foreign key |
 | `artist_id` | bigint | not null, indexed, foreign key |
-| `title` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
