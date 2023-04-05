@@ -45,6 +45,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | `id` | bigint | not null, primary key |
+| `duration` | string | not null |
 | `album_id` | bigint | not null, indexed, foreign key |
 | `artist_id` | bigint | not null, indexed, foreign key |
 | `title` | string | not null |
