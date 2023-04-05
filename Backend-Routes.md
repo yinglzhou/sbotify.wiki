@@ -28,9 +28,9 @@
 - `GET /api/artists/:id` - returns an artist
 
 ### `albums`
-- `GET /api/album` - returns relevant albums (filtered by `data`/`params`) (search)
-- `GET /api/album/:id` - returns an album
+- `GET /api/albums` - returns relevant albums (filtered by `data`/`params`) (search)
+- `GET /api/albums/:id` - returns an album
 
 ### `song`
-- `GET /api/song` - returns relevant song (filtered by `data`/`params`) (search)
-- `GET /api/song/:id` - returns a song 
+- `GET /api/songs` - returns relevant song (filtered by `data`/`params`) (search)
+- `GET /api/songs/:id` - returns a song 
